@@ -18,12 +18,12 @@
 		<input type="radio" required="true" value="abc" id="gender_m" name="gender">Male
 		<input type="radio" required="true" value="def" id="gender_f" name="gender">Female
 		<label for="cars">Car Brand</label>
-		<select id="cars">
-			<option value="" selected disabled>Please choose an option</option>
-			<option>BMW</option>
-			<option>Audi</option>
-			<option>Mustang</option>
-		</select>
+<select id="cars" name="cars" required>
+    <option value="" selected disabled>--Please choose an option--</option>
+    <option value="BMW">BMW</option>
+    <option value="Audi">Audi</option>
+    <option value="Mustang">Mustang</option>
+</select>
 		<label For="age">Age</label>
 		<input type="number" required="true" id="age" placeholder="Age">
 		<label for="dob">DOB</label>
@@ -34,8 +34,8 @@
 		<input type="Password" required="true" id="password" placeholder="Password">
 		<label for="tos">I agree to the TOS</label>
 		<input type="checkbox" required="true" id="tos">
-	</form>
 	<button type="submit">Submit</button>
+	</form>
     <script type="text/javascript" src="./script.js">
 </script>
 
